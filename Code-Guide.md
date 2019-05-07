@@ -20,8 +20,8 @@ LJ Ristovska wrote a nice [language-agnostic programming guide](https://rawcdn.g
     - :ok: state_fips, gas_flare_rate
     - :x: sfps, gf_rate
 - Variable names should be underscore separated unless they are short and it is clear:
-    - :ok: aqi_level
-    - :x: aqilevel
+    - :ok: unemployment_rate_over_65, aqilevel, aqi_level
+    - :x: unemploymentrateover65
 - Prefer clarity to brevity
     - :ok: state_fips
     - :x: s_fips
