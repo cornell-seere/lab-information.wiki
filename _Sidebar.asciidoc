@@ -7,5 +7,5 @@
 * https://github.com/cornell-seere/lab-information/wiki/coding-principles[Coding Principles]
 * Style Guides
   - https://github.com/cornell-seere/lab-information/wiki/paper-drafts[Paper Drafts]
-  - https://github.com/cornell-seere/lab-information/wiki/code-guide[Stata Code]
+  - https://github.com/cornell-seere/lab-information/wiki/code-guide[Code Guide]
 * https://github.com/cornell-seere/lab-information/wiki/software-manuals[Software Manuals]
