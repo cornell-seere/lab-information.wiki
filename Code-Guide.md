@@ -51,3 +51,22 @@ LJ Ristovska wrote a nice [language-agnostic programming guide](https://rawcdn.g
 - Be consistent
     - :ok: clean_nightlights_data, clean_birds_data
     - :x: clean_data_birds, clean_nightlights_data
+
+#### Spacing
+
+- Use one space before and after a single binary operator or a comparator.
+    - :ok: `this + that`, `this | that`, `a >= 0`
+    - :x: `this +that`, `this|that`, `a>=0`
+    - Spacing around `^`, `/`, or `*` is optional.
+  
+- Use a space after a comma
+    - :ok: run_regressions(data, fixed_effects)
+    - :x: run_regressions(data,fixed_effects)
+  
+- Do not use a space after a unary operator or `%` when used to force a type.
+    - :ok: `negative_id = -id`
+    - :x: `negative_id = - id`
+
+- If you are going to align vertically, prefer to align on the `=`.
+- If the left-hand-side name lengths vary greatly in subgroups, align subgroups on the `=`.
+- Prefer to split a long line after `=`, `,`, `||`, `&&`. or `(`.
