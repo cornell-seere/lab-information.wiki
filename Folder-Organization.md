@@ -8,7 +8,7 @@ GitHub and Dropbox have different features, which determine which file types we 
 The GitHub repo has two main folders: `code` and `output`
 * `code/build` contains all data prep code.
 * `code/analysis` contains all code to construct tables and figures.
-* `code/paper` contains all LaTeX code for the paper, this is the same code as on Overleaf.
+* `code/paper` contains all LaTeX code for the paper, this is the same code as on Overleaf. Clean all ancillary files (e.g. `.aux` `.bbl`) before pushing to the remote. 
 * `output/figures` contains figures for the paper, created by scripts in `code/analysis`.
 * `output/tables` contains tables for the paper, created by scripts in `code/analysis`.
 
