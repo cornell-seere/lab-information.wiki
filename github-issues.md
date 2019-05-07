@@ -1,4 +1,4 @@
-We use GitHub for *code-related* task management. All other larger tasks (e.g. track down some raw data, set up a meeting with Amanda) and meeting notes are done through Asana, and general project communication is done through Slack. Any code-related task that will take more than one hour should be set up as an Issue in the GitHub repo. 
+We use GitHub for *code-related* task management. All other larger tasks (e.g. track down some raw data, set up a meeting with Amanda) and meeting notes are done through Asana. General project communication (e.g. where's the meeting?) is done through Slack instead of e-mail. Any code-related task that will take more than one hour should be set up as an Issue in the GitHub repo. 
 
 #### Task deliverables
 * Each task should have a final deliverable summarizing the results.
