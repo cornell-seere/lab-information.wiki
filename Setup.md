@@ -6,7 +6,7 @@ We use GitHub for task management and version control. Send your GitHub username
 If you have not used GitHub before, [join GitHub](https://github.com/join) and also either [install GitHub desktop](https://desktop.github.com/) if you prefer to use GUIs or [install Git](https://git-scm.com/downloads) if you are comfortable with command line interfaces.
 
 #### Overleaf
-We use [Overleaf](Overleaf) as our cloud-based latex editor. It can sync with our output files (tables, figures) on GitHub.
+We use [Overleaf](https://overleaf.com) as our cloud-based latex editor. It can sync with our output files (tables, figures) on GitHub.
 
 #### R
 Data analysis will be done in R or Stata.
@@ -28,7 +28,7 @@ Numerical projects should be done in Julia.
 #### Dropbox
 
 ### Setting up the GitHub repository and Dropbox folders
-We store files on both a GitHub repo and Dropbox folder, depending on the file type. For each new project, we thus need one GitHub repo and one Dropbox folder, each with the same project name (e.g. "birds" or "ocean_pollution"). If the project does not yet exist, one person on the team needs to set these up and invite the other team members. 
+We store files on both a GitHub repo and Dropbox folder, depending on the file type. For each new project, we thus need one GitHub repo and one Dropbox folder, each with the same project name (e.g. "birds" or "ocean-pollution"). If the project does not yet exist, one person on the team needs to set these up and invite the other team members. 
 
 #### Initial setup
 The one team member who is setting up the folders should:
