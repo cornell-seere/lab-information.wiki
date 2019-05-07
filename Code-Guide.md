@@ -15,7 +15,7 @@ LJ Ristovska wrote a nice [language-agnostic programming guide](https://rawcdn.g
 #### Variables
 - Variable names should be lowercase:
     - :ok: county_fips
-    - :x: County_FIPS
+    - :x: County_FIPS, CountyFIPS, CountyFips, countyFIPS
 - Variable names should be descriptive: 
     - :ok: state_fips, gas_flare_rate
     - :x: sfps, gf_rate
@@ -33,4 +33,21 @@ LJ Ristovska wrote a nice [language-agnostic programming guide](https://rawcdn.g
     - :x: county_fips, fips_state
 
 #### Functions/programs (Stata name for a function)
-- Function and program names should be verbs describing what they do: `clean_birds` not `bird_cleaning` nor `bird_cleaner`
+- Function and program names should be verbs describing what they do
+    - :ok: clean_birds
+    - :x: bird_cleaning, bird_cleaner
+- Function names should be lowercase:
+    - :ok: clean_birds_data
+    - :x: CleanBirdsData, Clean_Birds_Data, cleanBirdsData
+- Function names should be underscore separated unless they are short and it is clear:
+    - :ok: analyze_nightlights_birds, cleanbirds
+    - :x: analyze_nightlights_birds
+- Prefer clarity to brevity
+    - :ok: clean_birds
+    - :x: cln_brds
+- Prefer specificity to generality
+    - :ok: analyze_nightlights_birds
+    - :x: analyze_data
+- Be consistent
+    - :ok: clean_nightlights_data, clean_birds_data
+    - :x: clean_data_birds, clean_nightlights_data
