@@ -23,7 +23,7 @@ General resources:
 - [AEM 7130 lecture notes on coding and Git](https://github.com/AEM7130/SPRING2019)
 - [Grant McDermott's lecture notes on the shell, data science in R, and Git](https://github.com/uo-ec607/lectures)
 
-Resources for learning git and GitHub workflow:
+Resources for learning Git and GitHub workflow:
 - [GitHub cheat sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
 - [10-minute GitHub guide](https://guides.github.com/activities/hello-world/)
 - [GitHub learning resources](https://help.github.com/articles/git-and-github-learning-resources/)
