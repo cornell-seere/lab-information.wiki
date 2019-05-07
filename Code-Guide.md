@@ -1,3 +1,5 @@
+The primary goal of your coding style should be **clarity**. We want other people and your future self to be able to easily understand what you wrote.
+
 LJ Ristovska wrote a nice [language-agnostic programming guide](https://rawcdn.githack.com/cornell-seere/lab-information/522ad77d4dbd28959b4a17f3df55014f987bd427/files/coding-for-economists.pdf).
 
 ### Language-specific style
