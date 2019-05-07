@@ -1,0 +1,1 @@
+[Slack](https://slack.com/) is where we will conduct project communication that isn't specifically task-related.
