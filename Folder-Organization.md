@@ -32,6 +32,9 @@ We also want to be able to trace dependencies and keep the folders clean of unus
 * `git/project-name/code/build/`, `Dropbox/project-name/data/raw/`, `Dropbox/project-namedata/intermediate/` should have parallel structures. For example, these folders might all have a subfolder called `nightlights` for the NOAA nightlights data, so code from `git/project-name/code/build/nightlights` prepares data from `Dropbox/project-name/data/raw/nightlights` and puts prepared data in `Dropbox/project-namedata/intermediate/nightlights`. 
 * Number code files in the sequence they should be run within each folder. For example, `git/project-name/code/build/nightlights` may have a file `1-pull-nightlights-api.r` and `2-process-nightlights.r`. This is because we will not be doing everything with one click until the project is sufficiently far along that we are generating final products and, until then, we want it to be clear the ordering of how files should be run.
 
+### Folder naming style
+All folder names should be in GitHub style: all lower case and dashes `-` (not underscores `_`) for spaces.
+
 ### Offline projects
 Some projects must be entirely disconnected from web access, e.g. projects at CRADC. We use the following approach:
 
