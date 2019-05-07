@@ -4,6 +4,7 @@
 * Project Management
  - https://github.com/cornell-seere/lab-information/wiki/github-issues[GitHub Issues]
  - https://github.com/cornell-seere/lab-information/wiki/github-commits[GitHub Commits]
+ - https://github.com/cornell-seere/lab-information/wiki/slack[Slack]
 * https://github.com/cornell-seere/lab-information/wiki/coding-principles[Coding Principles]
 * Style Guides
   - https://github.com/cornell-seere/lab-information/wiki/paper-drafts[Paper Drafts]
