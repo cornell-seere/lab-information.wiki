@@ -10,10 +10,27 @@ LJ Ristovska wrote a nice [language-agnostic programming guide](https://rawcdn.g
     - We follow the [JuliaPraxis style guide](https://github.com/JuliaPraxis) and [QuantEcon style guide](https://github.com/QuantEcon/lecture-source-jl/blob/master/style.md).
 
 ### General naming convention
-- Variables and functions/programs should be underscore separated: `clean_birds` not `cleanBirds` nor `CleanBirds`
+
 
 #### Variables
-- Variable names should be descriptive: `state_fips` not `sfps`, `gas_flare_rate` not `gf_rate`
+- Variable names should be lowercase:
+    - :ok: county_fips
+    - :x: County_FIPS
+- Variable names should be descriptive: 
+    - :ok: state_fips, gas_flare_rate
+    - :x: sfps, gf_rate
+- Variable names should be underscore separated unless they are short and it is clear:
+    - :ok: aqi_level
+    - :x: aqilevel
+- Prefer clarity to brevity
+    - :ok: state_fips
+    - :x: s_fips
+- Prefer specificity to generality
+    - :ok: nightlights_luminosity
+    - :x: nightlights
+- Be consistent
+    - :ok: county_fips, state_fips
+    - :x: county_fips, fips_state
 
 #### Functions/programs (Stata name for a function)
 - Function and program names should be verbs describing what they do: `clean_birds` not `bird_cleaning` nor `bird_cleaner`
