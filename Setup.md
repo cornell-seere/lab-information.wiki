@@ -28,7 +28,7 @@ Numerical projects should be done in Julia.
 #### Dropbox
 
 ### Setting up the GitHub repository and Dropbox folders
-We store files on both a GitHub repo and Dropbox folder, depending on the file type. For each new project, we thus need one GitHub repo and one Dropbox folder, each with the same project name (e.g. "birds" or "ocean_pollution"). If the project does not yet exist, one person on the team needs to set these up and invite the other team members. 
+We store files on both a GitHub repo and Dropbox folder, depending on the file type. For each new project, we thus need one GitHub repo and one Dropbox folder, each with the same project name (e.g. "birds" or "ocean-pollution"). If the project does not yet exist, one person on the team needs to set these up and invite the other team members. 
 
 #### Initial setup
 The one team member who is setting up the folders should:
