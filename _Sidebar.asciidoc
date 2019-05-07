@@ -1,0 +1,11 @@
+* https://github.com/cornell-seere/lab-information/wiki/overview[Overview]
+* https://github.com/cornell-seere/lab-information/wiki/setup[Setup]
+* https://github.com/cornell-seere/lab-information/wiki/folder-organization[Folder Organization]
+* Project Management
+ - https://github.com/cornell-seere/lab-information/wiki/github-issues[GitHub Issues]
+ - https://github.com/cornell-seere/lab-information/wiki/github-commits[GitHub Commits]
+* https://github.com/cornell-seere/lab-information/wiki/coding-principles[Coding Principles]
+* Style Guides
+  - https://github.com/cornell-seere/lab-information/wiki/paper-drafts[Paper Drafts]
+  - https://github.com/cornell-seere/lab-information/wiki/code-guide[Stata Code]
+* https://github.com/cornell-seere/lab-information/wiki/software-manuals[Software Manuals]
