@@ -6,7 +6,7 @@ We use GitHub for task management and version control. Send your GitHub username
 If you have not used GitHub before, [join GitHub](https://github.com/join) and also either [install GitHub desktop](https://desktop.github.com/) if you prefer to use GUIs or [install Git](https://git-scm.com/downloads) if you are comfortable with command line interfaces.
 
 #### Overleaf
-We use [Overleaf](Overleaf) as our cloud-based latex editor. It can sync with our output files (tables, figures) on GitHub.
+We use [Overleaf](https://overleaf.com) as our cloud-based latex editor. It can sync with our output files (tables, figures) on GitHub.
 
 #### R
 Data analysis will be done in R or Stata.
