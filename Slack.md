@@ -1,3 +1,0 @@
-[Slack](https://slack.com/) is where we will conduct project communication that isn't specifically task-related.
-
-Each project will have it's own channel (e.g. `#ocean-pollution`). Slack integrates with GitHub for task management. You'll need to install the apps from within Slack (left sidebar) and link them up to your GitHub account. You can then interact with GitHub using *slash* commands (e.g. `/github subscribe cornell-seere/lab-information`).
