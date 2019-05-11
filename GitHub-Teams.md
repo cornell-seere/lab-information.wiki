@@ -1,0 +1,1 @@
+For each project, a GitHub team should be created with the same name. All project related communication should be done through the team page.
