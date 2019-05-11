@@ -1,4 +1,4 @@
-We use GitHub for task management. **Issues** are used for code-related tasks, all other larger tasks (e.g. track down some raw data, set up a meeting with Amanda) and meeting notes are done through **Projects**. General project communication (e.g. where's the meeting?) is done through Slack instead of e-mail. Any code-related task that will take more than one hour should be set up as an Issue in the GitHub repo. 
+We use GitHub for task management. **Issues** are used for code-related tasks, all other larger tasks (e.g. track down some raw data, set up a meeting with Amanda) and meeting notes are done through **Projects**. General project communication (e.g. where's the meeting?) is done through GitHub teams instead of e-mail. Any code-related task that will take more than one hour should be set up as an Issue in the GitHub repo. 
 
 #### Task deliverables
 * Each task should have a final deliverable summarizing the results.
