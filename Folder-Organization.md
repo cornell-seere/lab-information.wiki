@@ -19,8 +19,8 @@ Dropbox stores all data files and other project documents.
 * `Dropbox/project-name/data/raw` stores all raw data files.
  - The raw data folder contains an Excel sheet `raw_data_notes.xlsx` that details the source, who downloaded it, when it was changed, and what the data are.
  - All raw data should be in their original form. All processing (e.g. unzipping, manipulating, importing into R) is done by programs.
-* `dropbox/project-name/data/intermediate/` stores all intermediate data files, i.e. processed files created by the code.
-* `dropbox/project-name/papers` stores all relevant literature, typically in pdf format. Please use the following format to name files: authors-year-journal_abbreviation.pdf. See the example file in the template.
+* `Dropbox/project-name/data/intermediate/` stores all intermediate data files, i.e. processed files created by the code.
+* `Dropbox/project-name/papers` stores all relevant literature, typically in pdf format. Please use the following format to name files: authors-year-journal_abbreviation.pdf. See the example file in the template.
 
 ### Exploratory work
 Especially early in a project, there will be exploratory work that may or may not go into the paper. This work could live in Git branches or `temp/` subfolders. Please keep this clean: once we are fairly sure that an analysis is not in the paper, it should be removed from the master repo. We can always return to it if needed.
