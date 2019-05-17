@@ -2,7 +2,7 @@ You will need the following software or website login credentials.
 
 ### Software
 #### GitHub
-We use GitHub for task management and version control. Send your GitHub username Ivan so you can be added to the group.
+We use GitHub for task management and version control. Send your GitHub username to Ivan so you can be added to the group.
 If you have not used GitHub before, [join GitHub](https://github.com/join) and also either [install GitHub desktop](https://desktop.github.com/) if you prefer to use GUIs or [install Git](https://git-scm.com/downloads) if you are comfortable with command line interfaces.
 
 #### Overleaf
